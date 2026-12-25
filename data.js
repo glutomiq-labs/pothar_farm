@@ -2965,6 +2965,46 @@ var FARM_DATA={
 "c": "Low",
 "s": "Planning estimate"
 },
+"lemon.gap": {
+"g": "Lemon and fodder",
+"n": "Space between lemon plants",
+"u": "m",
+"lo": 2.5,
+"v": 3,
+"hi": 4,
+"c": "High",
+"s": "AAU Package of Practices: 3 m x 3 m"
+},
+"areca.gap": {
+"g": "Banana and areca nut",
+"n": "Space between areca palms",
+"u": "m",
+"lo": 2.5,
+"v": 2.75,
+"hi": 3,
+"c": "High",
+"s": "AAU Package of Practices: 2.75 m x 2.75 m"
+},
+"banana.gap": {
+"g": "Banana and areca nut",
+"n": "Space between banana plants",
+"u": "m",
+"lo": 1.8,
+"v": 2.1,
+"hi": 2.4,
+"c": "High",
+"s": "AAU Package of Practices: 1.8 to 2.4 m by variety"
+},
+"hedge.save": {
+"g": "Lemon and fodder",
+"n": "Fewer stray cattle with a full lemon border",
+"u": "%",
+"lo": 20,
+"v": 45,
+"hi": 70,
+"c": "Low",
+"s": "Planning estimate; lemon is thorny"
+},
 "tiller.cost": {
 "g": "Machines and safety",
 "n": "Power tiller, 8-12 HP",
